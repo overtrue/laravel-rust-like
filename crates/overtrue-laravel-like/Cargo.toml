@@ -1,0 +1,19 @@
+[package]
+name = "overtrue-laravel-like"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+readme.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+description = "Laravel for Rust service provider for SQLite-backed likes and batch status queries."
+keywords = ["laravel", "like", "likes", "social", "sqlite"]
+
+[dependencies]
+laravel-rust.workspace = true
+overtrue-like = { version = "0.1.0", path = "../overtrue-like" }
+
+[dev-dependencies]
+tempfile = "3"
